@@ -96,6 +96,7 @@ int v_secure_pclose(FILE *);
 	})
 
 extern int system(const char *command) __attribute__((warning("please replace system() with v_secure_system()")));
+extern int popen(const char *command) __attribute__((warning("please replace popen() with v_secure_popen()")));
 
 extern int secure_system_call_p(const char *cmd, char *argv[]);
 extern int secure_system_call_vp(const char *cmd, ...);
